@@ -1,0 +1,6 @@
+{
+  "name": "رحلة العربية",
+  "description": "بازی ماجراجویی آفلاین آموزش زبان عربی برای دانش‌آموزان پایه‌های هفتم، هشتم و نهم متوسطه اول — راز نسخه گمشده",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

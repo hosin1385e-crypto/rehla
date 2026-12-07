@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">رحلة العربية</string>
+    <string name="story_title">راز نسخه گمشده</string>
+    <string name="story_subtitle">ماجراجویی آموزش زبان عربی</string>
+    <string name="cd_app_logo">نشان بازی رحلة العربية</string>
+    <string name="cd_back">بازگشت</string>
+    <string name="cd_audio_play">پخش تلفظ</string>
+    <string name="cd_settings">تنظیمات</string>
+    <string name="cd_dashboard">داشبورد پیشرفت</string>
+    <string name="cd_content_manager">مدیریت محتوا و پشتیبان‌گیری</string>
+    <string name="cd_interact">تعامل</string>
+</resources>
